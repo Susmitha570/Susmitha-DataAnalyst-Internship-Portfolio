@@ -6,7 +6,7 @@ Welcome to my Data Analyst Internship Portfolio!
 
 This repository brings together the projects, practical assignments, technical skills, and learning experiences I developed during my Data Analytics Internship at **ApexPlanet Software Pvt. Ltd.**
 
-The internship focuses on applying data analytics techniques to real-world datasets, extracting meaningful insights, and presenting data-driven business solutions.
+The internship focused on applying data analytics techniques to real-world datasets, extracting meaningful insights, and presenting data-driven business solutions.
 
 ---
 
